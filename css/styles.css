@@ -1,0 +1,653 @@
+/* ========================
+   BASE STYLES & VARIABLES
+   ========================*/
+:root {
+    --black: #111111;         
+    --white: #FAFAFA;         
+    --pure-white: #FFFFFF;
+    --sign-blue: #22B4C8;     
+    --pink-accent: #FF85A2;   
+    --text-grey: #555555;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#home {
+    scroll-margin-top: 90px; 
+}
+
+#services {
+    scroll-margin-top: 90px; 
+}
+
+#location {
+    scroll-margin-top: 90px; 
+}
+
+#payments {
+    scroll-margin-top: 114px; 
+}
+
+
+
+body {
+    background-color: var(--white);
+    color: var(--black);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden; 
+}
+
+h1, h2, h3, h4, .logo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: clamp(2.2rem, 6vw, 3.5rem); 
+    letter-spacing: -1px;
+}
+
+/* ===========
+   NAVIGATION 
+   =========== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    background-color: var(--black);
+    border-bottom: 3px solid var(--pink-accent); 
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.3rem;
+    color: var(--pure-white);
+    letter-spacing: 2px;
+}
+
+.logo i {
+    color: var(--pink-accent); 
+    margin-right: 5px;
+}
+
+.logo-image {
+    width: 80px; 
+    height: auto; 
+    margin-right: 10px; 
+    vertical-align: middle;
+    background-color:none;
+}
+
+.hamburger {
+    background: none;
+    border: none;
+    color: var(--pure-white);
+    font-size: 2rem;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.hamburger:hover {
+    color: var(--pink-accent); 
+}
+
+.mobile-menu {
+    position: fixed;
+    top: 0;
+    right: -100%; 
+    width: 100%;
+    height: 100vh;
+    background-color: var(--black);
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    transition: right 0.4s cubic-bezier(0.77, 0, 0.175, 1);
+    border-left: 5px solid var(--pink-accent); 
+}
+
+.mobile-menu.active {
+    right: 0; 
+}
+
+.menu-header {
+    display: flex;
+    justify-content: flex-end;
+    padding: 1.5rem 2rem;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    color: var(--pure-white);
+    font-size: 2.5rem;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close-btn:hover {
+    color: var(--pink-accent);
+}
+
+.menu-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: var(--pure-white);
+    font-family: 'Poppins', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.menu-item:hover {
+    color: var(--pink-accent); 
+}
+
+.call-btn {
+    text-decoration: none;
+    background-color: var(--pink-accent); 
+    color: var(--black);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    margin-top: 2rem;
+    display: inline-block;
+}
+
+/* =============
+   HERO SECTION 
+   =============*/
+.hero {
+    display: flex;
+    flex-direction: column;
+    padding: 3rem 1.5rem 4rem;
+    gap: 3rem;
+    background-color: var(--black);
+    color: var(--pure-white);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 9vw, 5rem);
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+    color: var(--pure-white);
+}
+
+.underlined {
+    text-decoration: underline;
+    text-decoration-thickness: 5px;
+    text-decoration-color: var(--pink-accent);
+    text-underline-offset: 6px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    font-weight: 400;
+    color: #DDDDDD;
+}
+
+.primary-btn {
+    text-decoration: none;
+    background-color: var(--pink-accent);
+    color: var(--black);
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 4px 4px 0px 0px var(--pure-white);
+    transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 0px 0px 0px 0px var(--pure-white);
+}
+
+.hero-image-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.hero-image-wrapper img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    box-shadow: 10px 10px 0px 0px var(--pink-accent);
+    border: 2px solid var(--black);
+}
+
+.spinning-badge {
+    position: absolute;
+    bottom: -30px;
+    left: -15px;
+    animation: spin 12s linear infinite;
+    background-color: var(--pink-accent); 
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+/* ==================
+   SCROLLING MARQUEE 
+   ================== */
+.marquee {
+    background-color: var(--sign-blue);
+    color: var(--black);
+    padding: 1rem 0;
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    border-bottom: 2px solid var(--black);
+}
+
+.marquee-content {
+    display: inline-block;
+    animation: scroll 15s linear infinite;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* ==============
+   SERVICES MENU 
+   ============== */
+.services {
+    padding: 5rem 1.5rem;
+    background-color: var(--white);
+}
+
+.dark-heading {
+    color: var(--black);
+    text-transform: uppercase;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.menu-category h3 {
+    font-size: 1.6rem;
+    color: var(--sign-blue); 
+    text-transform: uppercase;
+    border-bottom: 3px solid var(--black);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.menu-category h4 {
+    font-size: 1.2rem;
+    color: var(--black);
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.menu-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8rem 0;
+    border-bottom: 1px solid #E0E0E0;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.menu-row:last-child {
+    border-bottom: none;
+}
+
+.menu-row small {
+    color: var(--text-grey);
+    font-weight: 400;
+}
+
+.price {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--black);
+    font-size: 1.1rem;
+}
+
+.menu-row:hover {
+    background-color: rgba(34, 180, 200, 0.1); 
+    cursor: default;
+}
+
+.pricing-disclaimer {
+    text-align: center;
+    margin-top: -2rem;       
+    margin-bottom: 3rem;     
+    font-size: 0.95rem;
+    color: var(--text-grey);
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* ====================
+   LOCATION & PAYMENTS 
+   ==================== */
+.info-section {
+    padding: 4rem 1.5rem 6rem;
+    background-color: var(--black);
+    color: var(--pure-white);
+}
+
+/* Mobile & Tablet approach: flex column naturally stacks the photo above the text */
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.info-text h2 {
+    text-align: left;
+    margin-bottom: 2rem;
+    color: var(--pink-accent); 
+}
+
+.info-image-wrapper img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    box-shadow: -10px 10px 0px 0px var(--pink-accent);
+}
+
+.details-box {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.details-box h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--pure-white);
+    border-bottom: 2px solid var(--text-grey);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+.details-box p {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #DDDDDD;
+}
+
+.phone {
+    margin-bottom: 1rem;
+    font-weight: 800;
+    font-size: 1.3rem;
+    color: var(--pink-accent) !important; 
+}
+
+/* ==================
+   PAYMENTS SECTION
+   ================== */
+.payments {
+    margin-top: 3rem;
+    padding: 2rem;
+    border: 1px solid #333333;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.details-box .payments h3 {
+    font-size: 1.4rem;
+    color: var(--pure-white);
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+}
+
+.payment-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.pay-item {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    border-radius: 12px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.4rem; 
+    gap: 0.8rem;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+}
+
+.pay-logo {
+    width: 3.5rem;
+    height: 3.5rem;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.apple-brand {
+    background-color: #FFFFFF;
+    color: #000000;
+}
+
+.venmo-brand {
+    background-color: #008CFF;
+    color: #FFFFFF;
+}
+
+.zelle-brand {
+    background-color: #7413DC;
+    color: #FFFFFF;
+}
+
+/* =======
+   FOOTER
+   ======= */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--black);
+    color: var(--text-grey);
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    border-top: 1px solid #333333;
+}
+
+/* =======================
+   TABLET RESPONSIVENESS
+   ======================= */
+@media (min-width: 768px) {
+
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 1.5rem 4rem;
+    }
+    
+    .hero {
+        flex-direction: row;
+        align-items: center;
+        padding: 5rem 3rem 6rem;
+    }
+
+    .hero-content {
+        flex: 1;
+        padding-right: 2rem;
+    }
+
+    .hero-image-wrapper {
+        flex: 1;
+    }
+
+    .spinning-badge {
+        bottom: -40px;
+        left: -40px;
+        transform: scale(1.2);
+    }
+
+    .services {
+        padding: 6rem 3rem;
+    }
+
+    .menu-container {
+        flex-direction: row;
+        gap: 4rem;
+    }
+    
+    .menu-column {
+        flex: 1;
+    }
+
+    /* .info-container intentionally stays as a column here so the photo stays on top of the text */
+    .info-section {
+        padding: 6rem 3rem;
+    }
+
+    .payment-stack {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .pay-item {
+        flex: 1;
+        flex-direction: row;
+        padding: 1.5rem;
+        font-size: 1.1rem;
+        gap: 1rem;
+    }
+
+    .pay-logo {
+        width: 2.5rem;
+        height: 2.5rem;
+    }
+}
+
+/* =======================
+   DESKTOP RESPONSIVENESS
+   ======================= */
+@media (min-width: 1024px) {
+    .navbar {
+        padding: 1.5rem 5rem;
+    }
+
+    .hero {
+        padding: 6rem 5rem 8rem;
+        max-width: 1400px;
+        margin: 0 auto;
+        gap: 6rem;
+    }
+
+    .services, .info-section {
+        padding: 8rem 5rem;
+    }
+
+    .info-container {
+        flex-direction: row;
+        align-items: center;
+        gap: 4rem;
+    }
+
+    .info-image-wrapper {
+        flex: 1;
+        width: 100%;
+        order: 1;
+    }
+
+    .info-image-wrapper img {
+        width: 100%;
+        height: 550px;
+        object-fit: cover;
+        box-shadow: -10px 10px 0px 0px var(--pink-accent);
+    }
+
+    .info-text {
+        flex: 1;
+        margin-top: 0;
+        order: 2;
+    }
+}
+
+/* =======================
+   LARGE DESKTOP (1440px+)
+   ======================= */
+@media (min-width: 1440px) {
+    .navbar {
+        padding: 1.5rem 10vw; 
+    }
+
+    .hero h1 {
+        font-size: 6rem; 
+    }
+
+    .hero p {
+        font-size: 1.3rem; 
+    }
+
+    .menu-container {
+        max-width: 1200px;
+        gap: 6rem;
+    }
+
+    .info-container {
+        max-width: 1400px;
+        gap: 6rem;
+    }
+
+    .info-image-wrapper img {
+        max-height: 650px; 
+    }
+}

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krystala Salon | Hair & Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img class="logo-image" src="assets/image/logo.png" alt="Krystala Salon Logo" class="logo-image">
+            KRYSTALA SALON
+        </a>
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+    </header>
+
+    <nav class="mobile-menu" id="mobile-menu">
+        <div class="menu-header">
+            <button class="close-btn" id="close-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="menu-links">
+            <li><a href="#home" class="menu-item">Home</a></li>
+            <li><a href="#services" class="menu-item">Services</a></li>
+            <li><a href="#location" class="menu-item">Location</a></li>
+            <li><a href="#payments" class="menu-item">Payments</a></li>
+            
+            <li><a href="tel:+18082761926" class="call-btn">Call to Book</a></li>
+        </ul>
+    </nav>
+
+    <span id="home"></span>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>
+                <span class="underlined">Fierce styling</span><br>
+                <span class="underlined">starts with</span><br>
+                <span class="underlined">Krystala</span>
+            </h1>
+            <p>Experience unapologetic luxury and elevated styling in a space designed for you to shine.</p>
+            <a href="tel:+18082761926" class="primary-btn">Call to Book</a>
+        </div>
+        
+        <div class="hero-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=800&q=80" alt="Elegant Salon Interior">
+            <div class="spinning-badge">
+                <svg viewBox="0 0 100 100" width="120" height="120">
+                <path id="circlePath" d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0" fill="transparent" />
+                <text>
+                    <textPath href="#circlePath" fill="#111111" font-family="Poppins" font-size="10.5" font-weight="bold" letter-spacing="2.2">
+                    KRYSTALA SALON • EST 2026 • 
+                    </textPath>
+                </text>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <div class="marquee">
+        <div class="marquee-content">
+            <span>HAIR • COLOR • WAXING • PERMS • </span>
+            <span>HAIR • COLOR • WAXING • PERMS • </span>
+            <span>HAIR • COLOR • WAXING • PERMS • </span>
+            <span>HAIR • COLOR • WAXING • PERMS • </span>
+        </div>
+    </div>
+
+    <section class="services" id="services">
+        <h2 class="dark-heading">Service Menu</h2>
+        <p class="pricing-disclaimer">*Prices subject to change without prior notice.</p>
+        
+        <div class="menu-container">
+            <div class="menu-column">
+                <div class="menu-category">
+                    <h3>Haircuts</h3>
+                    <div class="menu-row"><span>Men</span> <span class="price">$45</span></div>
+                    <div class="menu-row"><span>Kid (Below 10 yrs)</span> <span class="price">$35</span></div>
+                    <div class="menu-row"><span>Senior Citizen (Men)</span> <span class="price">$35</span></div>
+                    <div class="menu-row"><span>Women</span> <span class="price">$55</span></div>
+                    <div class="menu-row"><span>Senior Citizen (Women)</span> <span class="price">$45</span></div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Texture & Treatment</h3>
+                    <h4>Perm</h4>
+                    <div class="menu-row"><span>Mens Perm</span> <span class="price">$85</span></div>
+                    <div class="menu-row"><span>Short</span> <span class="price">$100</span></div>
+                    <div class="menu-row"><span>Chin/Jaw</span> <span class="price">$120</span></div>
+                    <div class="menu-row"><span>Shoulder Blade</span> <span class="price">$140</span></div>
+                    <div class="menu-row"><span>Spiral Perm</span> <span class="price">$180</span></div>
+                    <br>
+                    <h4>Hair Rebonding</h4>
+                    <div class="menu-row">
+                        <span>Shoulder Blade <br><small>(Depends on hair density)</small></span> 
+                        <span class="price">$350</span>
+                    </div>
+                    <br>
+                    <h4>Hair Treatment</h4>
+                    <div class="menu-row"><span>Chin/Jaw</span> <span class="price">$80</span></div>
+                    <div class="menu-row"><span>Shoulder Blade</span> <span class="price">$120</span></div>
+                </div>
+
+                
+            </div>
+
+            <div class="menu-column">
+                <div class="menu-category">
+                    <h3>Highlights</h3>
+                    <h4>Partial</h4>
+                    <div class="menu-row"><span>Shoulder Length</span> <span class="price">$100</span></div>
+                    <div class="menu-row"><span>Shoulder Blade</span> <span class="price">$150</span></div>
+                    <div class="menu-row"><span>Small of Back</span> <span class="price">$170</span></div>
+                    <br>
+                    <h4>Full</h4>
+                    <div class="menu-row"><span>Shoulder Length</span> <span class="price">$150</span></div>
+                    <div class="menu-row"><span>Shoulder Blade</span> <span class="price">$170</span></div>
+                    <div class="menu-row"><span>Small of Back</span> <span class="price">$200</span></div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Color (Single Process)</h3>
+                    <div class="menu-row"><span>Short</span> <span class="price">$85</span></div>
+                    <div class="menu-row"><span>Chin/Jaw</span> <span class="price">$100</span></div>
+                    <div class="menu-row"><span>Shoulder Length</span> <span class="price">$130</span></div>
+                    <div class="menu-row"><span>Shoulder Blade</span> <span class="price">$150</span></div>
+                    <div class="menu-row"><span>Small of Back</span> <span class="price">$170</span></div>
+                    <div class="menu-row"><span>Mens Haircut with Color</span> <span class="price">$70</span></div>
+                </div>
+
+                <div class="menu-category">
+                    <h3>Waxing</h3>
+                    <div class="menu-row"><span>Eyebrow</span> <span class="price">$20</span></div>
+                    <div class="menu-row"><span>Lip</span> <span class="price">$10</span></div>
+                    <div class="menu-row"><span>Chin</span> <span class="price">$10</span></div>
+                </div>
+            </div>
+        </div>  
+    </section>
+
+    <section class="info-section">
+        <div class="info-container">
+            <div class="info-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=800&q=80" alt="Salon Details">
+            </div>
+            <div class="info-text">
+                <h2>Visit Krystala Salon</h2>
+                <div class="details-box">
+                    <div class="hours">
+                        <h3>Hours</h3>
+                        <p><strong>Monday to Sunday:</strong> 9:00 AM - 6:00 PM</p>
+                    </div>
+                    <div class="location" id="location">
+                        <h3>Location</h3>
+                        <p>283 Lalo St<br>Kahului, HI 96732</p>
+                    </div>
+                    
+                    <div class="payments" id="payments">
+                        <h3>Payments Accepted Methods</h3>
+                        <p class="phone">(808) 276-1926</p>
+                        <div class="payment-stack">
+                            <div class="pay-item apple-brand">
+                                <img src="https://cdn.simpleicons.org/apple/000000" alt="Apple Logo" class="pay-logo">
+                                <span>Apple Pay</span>
+                            </div>
+                            <div class="pay-item venmo-brand">
+                                <svg viewBox="0 0 512 512" class="pay-logo" xmlns="http://www.w3.org/2000/svg">
+                                    <path fill="#FFFFFF" d="m381.4 105.3c11 18.1 15.9 36.7 15.9 60.3 0 75.1-64.1 172.7-116.2 241.2h-118.8l-47.6-285 104.1-9.9 25.3 202.8c23.5-38.4 52.6-98.7 52.6-139.7 0-22.5-3.9-37.8-9.9-50.4z"/>
+                                </svg>
+                                <span>Venmo</span>
+                            </div>
+                            <div class="pay-item zelle-brand">
+                                <img src="https://cdn.simpleicons.org/zelle/ffffff" alt="Zelle Logo" class="pay-logo">
+                                <span>Zelle</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Krystala Salon. Stay Gorgeous.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
